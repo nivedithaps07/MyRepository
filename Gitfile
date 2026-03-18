@@ -1,0 +1,7 @@
+ bash
+git config--global user.name "nivedithaps07"
+git config--global user.email "nivedithaps07@gmail.com
+bash
+git config--list
+bash
+mkdir
